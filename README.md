@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Nakul Balaiwar</h1>
+<h1 align="center">Hi 👋, I'm Nakul</h1>
 
 <p align="center">
   <b>Full Stack Developer • Python • AI Systems</b>
@@ -53,9 +53,6 @@
 <p align="center">
 <a href="https://twitter.com/babubhaiyaog">
   <img src="https://img.shields.io/badge/Twitter-000?style=for-the-badge&logo=twitter&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/nakul balaiwar">
-  <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://leetcode.com/babubhaiya">
   <img src="https://img.shields.io/badge/LeetCode-000?style=for-the-badge&logo=leetcode&logoColor=white"/>
