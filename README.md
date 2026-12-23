@@ -1,33 +1,22 @@
 # Nakul Balaiwar
 
-Full-stack & AI systems engineer. Building fast interfaces, Python backends, and retrieval pipelines.
+Full-stack & AI systems engineer. Designing fast interfaces, Python backends, and retrieval pipelines.
 
 [LinkedIn](https://www.linkedin.com/in/nakul-balaiwar/) &nbsp;&middot;&nbsp; [StackPlane](https://github.com/Nakul611/backend-sp) &nbsp;&middot;&nbsp; [CodeChef](https://www.codechef.com/users/gnakul46) &nbsp;&middot;&nbsp; [LeetCode](https://leetcode.com/babubhaiya) &nbsp;&middot;&nbsp; [gnakul46@gmail.com](mailto:gnakul46@gmail.com)
 
 <br/>
 
 <p align="center">
-  <img src="./assets/terminal.gif" width="100%" alt="Terminal intro" />
+  <img src="./assets/showreel.gif" width="100%" alt="Live product showreel — Saabut, SwapCar, and UrbanStyle" />
+  <br/>
+  <sub>
+    <a href="https://www.saabut.com/"><b>Saabut &#8599;</b></a>
+    &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+    <a href="https://carswap-two.vercel.app/"><b>SwapCar &#8599;</b></a>
+    &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+    <a href="https://urbanstyleproject.com/"><b>UrbanStyle &#8599;</b></a>
+  </sub>
 </p>
-
-### Live Products
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://www.saabut.com/"><img src="./assets/saabut.png" alt="Saabut" /></a>
-      <br/><sub><b><a href="https://www.saabut.com/">Saabut</a></b> — B2B export &amp; sourcing</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://carswap-two.vercel.app/"><img src="./assets/carswap.png" alt="SwapCar" /></a>
-      <br/><sub><b><a href="https://carswap-two.vercel.app/">SwapCar</a></b> — Peer car sharing</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://urbanstyleproject.com/"><img src="./assets/urbanstyle.png" alt="UrbanStyle" /></a>
-      <br/><sub><b><a href="https://urbanstyleproject.com/">UrbanStyle</a></b> — Marketplace agency</sub>
-    </td>
-  </tr>
-</table>
 
 ### Systems &amp; AI
 
