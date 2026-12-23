@@ -43,14 +43,14 @@
       <animate attributeName="x" values="-220;940" dur="5.5s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Status pill with breathing beacon -->
-    <rect x="44" y="38" width="218" height="28" rx="14" fill="#18181B" stroke="#27272A" stroke-width="1"/>
-    <circle cx="62" cy="52" r="4" fill="#22C55E"/>
-    <circle cx="62" cy="52" r="5" fill="none" stroke="#22C55E" stroke-width="1.4" opacity="0.7">
-      <animate attributeName="r" values="4;11" dur="2.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.75;0" dur="2.2s" repeatCount="indefinite"/>
+    <!-- Status pill with calm location beacon (no Open to Work) -->
+    <rect x="44" y="38" width="132" height="28" rx="14" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+    <circle cx="62" cy="52" r="4" fill="#38BDF8"/>
+    <circle cx="62" cy="52" r="5" fill="none" stroke="#38BDF8" stroke-width="1.4" opacity="0.7">
+      <animate attributeName="r" values="4;11" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0" dur="2.6s" repeatCount="indefinite"/>
     </circle>
-    <text x="77" y="56.5" fill="#E4E4E7" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.2">Open to Work · Noida, India</text>
+    <text x="77" y="56.5" fill="#E4E4E7" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.2">Noida, India</text>
 
     <!-- Main display title -->
     <text x="44" y="132" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="750" letter-spacing="-1.6">Nakul Balaiwar</text>
