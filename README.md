@@ -41,11 +41,3 @@ Full-stack & AI systems engineer. Building fast interfaces, Python backends, and
 ### Stack
 
 `Python` `TypeScript` `JavaScript` `Rust` `C++` &nbsp;&middot;&nbsp; `Next.js` `React.js` `Tailwind CSS` &nbsp;&middot;&nbsp; `FastAPI` `Node.js` `Express.js` `Axum` `Tokio` &nbsp;&middot;&nbsp; `LangChain` `LangGraph` `RAG` `Vertex AI` `Gemini` &nbsp;&middot;&nbsp; `PostgreSQL` `pgvector` `Redis` `MongoDB` `Docker` `AWS` `GCP`
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nakul611/Nakul611/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nakul611/Nakul611/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Nakul611/Nakul611/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
