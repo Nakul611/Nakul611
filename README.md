@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Nakul Balaiwar — Full-Stack and AI Engineer" />
+  <img src="./assets/hero.svg?v=2" width="100%" alt="Nakul Balaiwar — Full-Stack and AI Engineer" />
   <br/>
   <sub>
     <a href="https://www.linkedin.com/in/nakul-balaiwar/"><b>LinkedIn</b></a>
@@ -17,9 +17,9 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/showcase-top.svg" width="100%" alt="WhatsApp-First Field Ops and Shared Production RAG Service" />
+  <img src="./assets/showcase-top.svg?v=2" width="100%" alt="WhatsApp-First Field Ops and Shared Production RAG Service" />
   <br/><br/>
-  <img src="./assets/showcase-bottom.svg" width="100%" alt="AI Healthcare Voice Agent and StackPlane Control Plane" />
+  <img src="./assets/showcase-bottom.svg?v=2" width="100%" alt="AI Healthcare Voice Agent and StackPlane Control Plane" />
 </div>
 
 <br/>
