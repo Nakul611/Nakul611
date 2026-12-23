@@ -1,0 +1,89 @@
+<svg width="900" height="252" viewBox="0 0 900 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="c3glow" cx="85%" cy="15%" r="70%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="c4glow" cx="85%" cy="15%" r="70%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B0B0E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- LEFT CARD: UPSTC Hackathon Voice & RAG Agent -->
+  <g>
+    <rect x="0.5" y="0.5" width="440" height="251" rx="16" fill="#0B0B0E" stroke="#27272A" stroke-width="1"/>
+    <rect x="1" y="1" width="439" height="250" rx="15.5" fill="url(#c3glow)"/>
+
+    <!-- Mini Voice Waveform + HITL Preview -->
+    <rect x="20" y="20" width="400" height="92" rx="10" fill="#121216" stroke="#222228" stroke-width="1"/>
+    <!-- Waveform bars -->
+    <rect x="38" y="54" width="5" height="16" rx="2.5" fill="#F59E0B" opacity="0.55"/>
+    <rect x="49" y="42" width="5" height="36" rx="2.5" fill="#F59E0B" opacity="0.85"/>
+    <rect x="60" y="34" width="5" height="50" rx="2.5" fill="#FBBF24"/>
+    <rect x="71" y="46" width="5" height="28" rx="2.5" fill="#F59E0B" opacity="0.8"/>
+    <rect x="82" y="38" width="5" height="44" rx="2.5" fill="#FBBF24"/>
+    <rect x="93" y="50" width="5" height="20" rx="2.5" fill="#F59E0B" opacity="0.6"/>
+    <rect x="104" y="44" width="5" height="32" rx="2.5" fill="#F59E0B" opacity="0.9"/>
+    <rect x="115" y="54" width="5" height="14" rx="2.5" fill="#F59E0B" opacity="0.5"/>
+    <!-- Escalation card inside -->
+    <rect x="142" y="36" width="262" height="44" rx="8" fill="#18181B" stroke="#27272A"/>
+    <circle cx="158" cy="58" r="4" fill="#F59E0B"/>
+    <text x="170" y="54" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" font-weight="600">Human-in-the-Loop Escalation</text>
+    <text x="170" y="69" fill="#71717A" font-family="ui-monospace, Menlo, monospace" font-size="9">Doctor · ASHA Worker · Ambulance</text>
+    <text x="38" y="99.5" fill="#71717A" font-family="ui-monospace, Menlo, monospace" font-size="9.5">LANGGRAPH STATE MACHINE · VOICE + WHATSAPP</text>
+
+    <!-- Text Content -->
+    <text x="22" y="141" fill="#FBBF24" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">UPSTC HACKATHON · AGENTIC AI</text>
+    <text x="22" y="166" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3">AI Healthcare Voice &amp; RAG</text>
+    <text x="22" y="189" fill="#A1A1AA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Stateful beneficiary registration, ABHA ID support, voice</text>
+    <text x="22" y="206" fill="#A1A1AA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">calls &amp; real-time Hindi/English triage escalation.</text>
+
+    <!-- Tech pills -->
+    <rect x="22" y="220" width="74" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="59" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">LangGraph</text>
+    <rect x="102" y="220" width="78" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="141" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">ElevenLabs</text>
+    <rect x="186" y="220" width="54" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="213" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">Exotel</text>
+    <rect x="246" y="220" width="44" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="268" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">RAG</text>
+  </g>
+
+  <!-- RIGHT CARD: StackPlane Cloud Control Plane -->
+  <g transform="translate(459.5, 0)">
+    <rect x="0.5" y="0.5" width="440" height="251" rx="16" fill="#0B0B0E" stroke="#27272A" stroke-width="1"/>
+    <rect x="1" y="1" width="439" height="250" rx="15.5" fill="url(#c4glow)"/>
+
+    <!-- Mini Terminal & Fleet Status Box -->
+    <rect x="20" y="20" width="400" height="92" rx="10" fill="#121216" stroke="#222228" stroke-width="1"/>
+    <text x="36" y="42" fill="#38BDF8" font-family="ui-monospace, Menlo, monospace" font-size="10">$ stackplane fleet status --multi-cloud</text>
+    <circle cx="42" cy="60" r="3" fill="#22C55E"/>
+    <text x="52" y="63.5" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="9.5">aws-ap-south-1</text>
+    <text x="176" y="63.5" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="9.5">healthy</text>
+    <text x="242" y="63.5" fill="#71717A" font-family="ui-monospace, Menlo, monospace" font-size="9.5">3s ws stream</text>
+    <circle cx="42" cy="77" r="3" fill="#22C55E"/>
+    <text x="52" y="80.5" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="9.5">gcp-asia-south1</text>
+    <text x="176" y="80.5" fill="#4ADE80" font-family="ui-monospace, Menlo, monospace" font-size="9.5">healthy</text>
+    <text x="242" y="80.5" fill="#71717A" font-family="ui-monospace, Menlo, monospace" font-size="9.5">ssm tunnel</text>
+    <text x="36" y="99.5" fill="#71717A" font-family="ui-monospace, Menlo, monospace" font-size="9.5">LOG_CHUNK STREAM · WEBHOOK CI/CD · 20+ NODES</text>
+
+    <!-- Text Content -->
+    <text x="22" y="141" fill="#38BDF8" font-family="ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">OPEN SOURCE · SYSTEMS &amp; DEVOPS</text>
+    <text x="22" y="166" fill="#FAFAFA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3">StackPlane Control Plane</text>
+    <text x="22" y="189" fill="#A1A1AA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">Multi-cloud fleet orchestrator, sandboxed web terminal</text>
+    <text x="22" y="206" fill="#A1A1AA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12.5">&amp; real-time telemetry streaming across AWS/GCP/Azure.</text>
+
+    <!-- Tech pills -->
+    <rect x="22" y="220" width="46" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="45" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">Rust</text>
+    <rect x="74" y="220" width="46" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="97" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">Axum</text>
+    <rect x="126" y="220" width="52" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="152" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">Tokio</text>
+    <rect x="184" y="220" width="76" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="222" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">WebSockets</text>
+    <rect x="266" y="220" width="66" height="20" rx="6" fill="#18181B" stroke="#27272A"/>
+    <text x="299" y="233.5" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, Menlo, monospace" font-size="10">MongoDB</text>
+  </g>
+</svg>
